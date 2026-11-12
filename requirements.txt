@@ -1,0 +1,12 @@
+torch>=2.8
+torchvision
+torchaudio
+numpy
+scipy
+matplotlib
+scikit-learn
+datasets
+ipykernel
+nbconvert
+nbformat
+nbclient
